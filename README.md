@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./Assets/document/social-preview.png" alt="Jurassic Adventure Banner" width="100%" />
+</p>
+
 <h1 align="center">
   <img src="./Assets/document/game-logo.png" alt="icon" width="200"></img>
   <br>
